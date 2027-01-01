@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/icon.png" width="96" height="96" alt="Artale 經驗辨識小工具圖示">
+<img src="docs/icon.png" width="96" height="96" alt="ExpLens - Artale 練功儀表板圖示">
 
-# Artale 經驗辨識小工具
+# ExpLens - Artale 練功儀表板
 
 像素風的 MapleStory Worlds – Artale 經驗效率計量器 開啟就自動找到畫面上的 EXP，算出即時效率、升級預估和走勢圖，buff 消失時還會提醒你重新上
 

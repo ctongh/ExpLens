@@ -1,4 +1,4 @@
-Artale EXP Meter — Proprietary License
+ExpLens — Proprietary License
 
 Copyright (c) 2026 ctongh. All rights reserved.
 
