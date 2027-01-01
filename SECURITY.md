@@ -14,7 +14,7 @@
 
 ```powershell
 # 直接看雜湊值，和 Release 頁的 checksums.txt 比對
-Get-FileHash .\artale-exp-meter-windows-x64.exe -Algorithm SHA256
+Get-FileHash .\ExpLens-windows-x64.exe -Algorithm SHA256
 ```
 
 或把 `checksums.txt` 一起下載到同一個資料夾，用附的腳本自動核對：

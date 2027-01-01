@@ -18,7 +18,7 @@
 
 ## 下載與使用
 
-1. 到 [Releases](../../releases/latest) 下載 `artale-exp-meter-windows-x64.exe`
+1. 到 [Releases](../../releases/latest) 下載 `ExpLens-windows-x64.exe`
 2. 開啟遊戲，再開這個程式，它會自己找到 EXP 並開始計算
 
 支援 Windows 10／11（64 位元），單一 exe、免安裝
